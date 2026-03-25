@@ -1,7 +1,7 @@
-# 🛒 OLX Real-Time Ad Tracker Bot
+# 🛒 OLX Hunter Bot
 
 <p align="center">
-  <img src="assets/logo.png" width="200" alt="OLX Tracker Bot Logo">
+  <img src="bot_logo.png" width="200" alt="OLX Tracker Bot Logo">
 </p>
 
 **Асинхронний Telegram-бот для миттєвого відстеження нових оголошень на OLX. Створений для перекупів та тих, хто цінує швидкість.**
@@ -55,12 +55,12 @@
 Структура проекту розбита на логічні модулі для легкого масштабування та підтримки:
 
 *(Тут будуть скріншоти твоєї структури папок)*
-![Project Structure](assets/structure.png)
+![Project Structure](struct.png)
 
 ---
 
 ## 🔮 Плани на розвиток (Roadmap)
-* Інтеграція нових платформ для парсингу (наприклад, AUTO.RIA).
+* Інтеграція нових платформ для парсингу.
 * Впровадження автоматичної системи оплати для купівлі Premium-доступу (Crypto/Fiat).
 
 ---
